@@ -1,0 +1,815 @@
+{
+type: uploaded file
+fileName: provi_mobile_optimized.html
+fullContent:
+<html lang="fr"><head>
+
+<script class="injected-ffc2e83d85">
+(function(){'use strict';function q(b){var c=0;return function(){return c<b.length?{done:!1,value:b[c++]}:{done:!0}}}function t(b){var c=typeof Symbol!="undefined"&&Symbol.iterator&&b[Symbol.iterator];if(c)return c.call(b);if(typeof b.length=="number")return{next:q(b)};throw Error(String(b)+" is not an iterable or ArrayLike");}var u=typeof Object.defineProperties=="function"?Object.defineProperty:function(b,c,g){if(b==Array.prototype||b==Object.prototype)return b;b[c]=g.value;return b};
+function v(b){b=["object"==typeof globalThis&&globalThis,b,"object"==typeof window&&window,"object"==typeof self&&self,"object"==typeof global&&global];for(var c=0;c<b.length;++c){var g=b[c];if(g&&g.Math==Math)return g}throw Error("Cannot find global object");}var w=v(this);function x(b,c){if(c)a:{var g=w;b=b.split(".");for(var h=0;h<b.length-1;h++){var l=b[h];if(!(l in g))break a;g=g[l]}b=b[b.length-1];h=g[b];c=c(h);c!=h&&c!=null&&u(g,b,{configurable:!0,writable:!0,value:c})}}
+function y(){this.j=!1;this.g=null;this.u=void 0;this.h=1;this.v=this.l=0;this.i=null}function z(b){if(b.j)throw new TypeError("Generator is already running");b.j=!0}y.prototype.o=function(b){this.u=b};function A(b,c){b.i={I:c,J:!0};b.h=b.l||b.v}y.prototype.return=function(b){this.i={return:b};this.h=this.v};function B(b){this.g=new y;this.h=b}function E(b,c){z(b.g);var g=b.g.g;if(g)return F(b,"return"in g?g["return"]:function(h){return{value:h,done:!0}},c,b.g.return);b.g.return(c);return G(b)}
+function F(b,c,g,h){try{var l=c.call(b.g.g,g);if(!(l instanceof Object))throw new TypeError("Iterator result "+l+" is not an object");if(!l.done)return b.g.j=!1,l;var m=l.value}catch(f){return b.g.g=null,A(b.g,f),G(b)}b.g.g=null;h.call(b.g,m);return G(b)}function G(b){for(;b.g.h;)try{var c=b.h(b.g);if(c)return b.g.j=!1,{value:c.value,done:!1}}catch(g){b.g.u=void 0,A(b.g,g)}b.g.j=!1;if(b.g.i){c=b.g.i;b.g.i=null;if(c.J)throw c.I;return{value:c.return,done:!0}}return{value:void 0,done:!0}}
+function H(b){this.next=function(c){z(b.g);b.g.g?c=F(b,b.g.g.next,c,b.g.o):(b.g.o(c),c=G(b));return c};this.throw=function(c){z(b.g);b.g.g?c=F(b,b.g.g["throw"],c,b.g.o):(A(b.g,c),c=G(b));return c};this.return=function(c){return E(b,c)};this[Symbol.iterator]=function(){return this}}function I(b){function c(h){return b.next(h)}function g(h){return b.throw(h)}return new Promise(function(h,l){function m(f){f.done?h(f.value):Promise.resolve(f.value).then(c,g).then(m,l)}m(b.next())})}
+x("Symbol",function(b){function c(m){if(this instanceof c)throw new TypeError("Symbol is not a constructor");return new g(h+(m||"")+"_"+l++,m)}function g(m,f){this.g=m;u(this,"description",{configurable:!0,writable:!0,value:f})}if(b)return b;g.prototype.toString=function(){return this.g};var h="jscomp_symbol_"+(Math.random()*1E9>>>0)+"_",l=0;return c});
+x("Symbol.iterator",function(b){if(b)return b;b=Symbol("Symbol.iterator");u(Array.prototype,b,{configurable:!0,writable:!0,value:function(){return J(q(this))}});return b});function J(b){b={next:b};b[Symbol.iterator]=function(){return this};return b}
+x("Promise",function(b){function c(f){this.h=0;this.i=void 0;this.g=[];this.u=!1;var a=this.j();try{f(a.resolve,a.reject)}catch(d){a.reject(d)}}function g(){this.g=null}function h(f){return f instanceof c?f:new c(function(a){a(f)})}if(b)return b;g.prototype.h=function(f){if(this.g==null){this.g=[];var a=this;this.i(function(){a.l()})}this.g.push(f)};var l=w.setTimeout;g.prototype.i=function(f){l(f,0)};g.prototype.l=function(){for(;this.g&&this.g.length;){var f=this.g;this.g=[];for(var a=0;a<f.length;++a){var d=
+f[a];f[a]=null;try{d()}catch(e){this.j(e)}}}this.g=null};g.prototype.j=function(f){this.i(function(){throw f;})};c.prototype.j=function(){function f(e){return function(k){d||(d=!0,e.call(a,k))}}var a=this,d=!1;return{resolve:f(this.D),reject:f(this.l)}};c.prototype.D=function(f){if(f===this)this.l(new TypeError("A Promise cannot resolve to itself"));else if(f instanceof c)this.G(f);else{a:switch(typeof f){case "object":var a=f!=null;break a;case "function":a=!0;break a;default:a=!1}a?this.C(f):this.o(f)}};
+c.prototype.C=function(f){var a=void 0;try{a=f.then}catch(d){this.l(d);return}typeof a=="function"?this.H(a,f):this.o(f)};c.prototype.l=function(f){this.v(2,f)};c.prototype.o=function(f){this.v(1,f)};c.prototype.v=function(f,a){if(this.h!=0)throw Error("Cannot settle("+f+", "+a+"): Promise already settled in state"+this.h);this.h=f;this.i=a;this.h===2&&this.F();this.K()};c.prototype.F=function(){var f=this;l(function(){if(f.B()){var a=w.console;typeof a!=="undefined"&&a.error(f.i)}},1)};c.prototype.B=
+function(){if(this.u)return!1;var f=w.CustomEvent,a=w.Event,d=w.dispatchEvent;if(typeof d==="undefined")return!0;typeof f==="function"?f=new f("unhandledrejection",{cancelable:!0}):typeof a==="function"?f=new a("unhandledrejection",{cancelable:!0}):(f=w.document.createEvent("CustomEvent"),f.initCustomEvent("unhandledrejection",!1,!0,f));f.promise=this;f.reason=this.i;return d(f)};c.prototype.K=function(){if(this.g!=null){for(var f=0;f<this.g.length;++f)m.h(this.g[f]);this.g=null}};var m=new g;c.prototype.G=
+function(f){var a=this.j();f.A(a.resolve,a.reject)};c.prototype.H=function(f,a){var d=this.j();try{f.call(a,d.resolve,d.reject)}catch(e){d.reject(e)}};c.prototype.then=function(f,a){function d(n,r){return typeof n=="function"?function(C){try{e(n(C))}catch(D){k(D)}}:r}var e,k,p=new c(function(n,r){e=n;k=r});this.A(d(f,e),d(a,k));return p};c.prototype.catch=function(f){return this.then(void 0,f)};c.prototype.A=function(f,a){function d(){switch(e.h){case 1:f(e.i);break;case 2:a(e.i);break;default:throw Error("Unexpected state: "+
+e.h);}}var e=this;this.g==null?m.h(d):this.g.push(d);this.u=!0};c.resolve=h;c.reject=function(f){return new c(function(a,d){d(f)})};c.race=function(f){return new c(function(a,d){for(var e=t(f),k=e.next();!k.done;k=e.next())h(k.value).A(a,d)})};c.all=function(f){var a=t(f),d=a.next();return d.done?h([]):new c(function(e,k){function p(C){return function(D){n[C]=D;r--;r==0&&e(n)}}var n=[],r=0;do n.push(void 0),r++,h(d.value).A(p(n.length-1),k),d=a.next();while(!d.done)})};return c});
+function K(b,c){return Object.prototype.hasOwnProperty.call(b,c)}x("Object.is",function(b){return b?b:function(c,g){return c===g?c!==0||1/c===1/g:c!==c&&g!==g}});x("Array.prototype.includes",function(b){return b?b:function(c,g){var h=this;h instanceof String&&(h=String(h));var l=h.length;g=g||0;for(g<0&&(g=Math.max(g+l,0));g<l;g++){var m=h[g];if(m===c||Object.is(m,c))return!0}return!1}});
+x("String.prototype.includes",function(b){return b?b:function(c,g){if(this==null)throw new TypeError("The 'this' value for String.prototype.includes must not be null or undefined");if(c instanceof RegExp)throw new TypeError("First argument to String.prototype.includes must not be a regular expression");return this.indexOf(c,g||0)!==-1}});
+x("WeakMap",function(b){function c(d){this.g=(a+=Math.random()+1).toString();if(d){d=t(d);for(var e;!(e=d.next()).done;)e=e.value,this.set(e[0],e[1])}}function g(){}function h(d){var e=typeof d;return e==="object"&&d!==null||e==="function"}function l(d){if(!K(d,f)){var e=new g;u(d,f,{value:e})}}function m(d){var e=Object[d];e&&(Object[d]=function(k){if(k instanceof g)return k;Object.isExtensible(k)&&l(k);return e(k)})}if(function(){if(!b||!Object.seal)return!1;try{var d=Object.seal({}),e=Object.seal({}),
+k=new b([[d,2],[e,3]]);if(k.get(d)!=2||k.get(e)!=3)return!1;k.delete(d);k.set(e,4);return!k.has(d)&&k.get(e)==4}catch(p){return!1}}())return b;var f="$jscomp_hidden_"+Math.random();m("freeze");m("preventExtensions");m("seal");var a=0;c.prototype.set=function(d,e){if(!h(d))throw Error("Invalid WeakMap key");l(d);if(!K(d,f))throw Error("WeakMap key fail: "+d);d[f][this.g]=e;return this};c.prototype.get=function(d){return h(d)&&K(d,f)?d[f][this.g]:void 0};c.prototype.has=function(d){return h(d)&&K(d,
+f)&&K(d[f],this.g)};c.prototype.delete=function(d){return h(d)&&K(d,f)&&K(d[f],this.g)?delete d[f][this.g]:!1};return c});
+x("Map",function(b){function c(){var a={};return a.m=a.next=a.head=a}function g(a,d){var e=a[1];return J(function(){if(e){for(;e.head!=a[1];)e=e.m;for(;e.next!=e.head;)return e=e.next,{done:!1,value:d(e)};e=null}return{done:!0,value:void 0}})}function h(a,d){var e=d&&typeof d;e=="object"||e=="function"?m.has(d)?e=m.get(d):(e=""+ ++f,m.set(d,e)):e="p_"+d;var k=a[0][e];if(k&&K(a[0],e))for(a=0;a<k.length;a++){var p=k[a];if(d!==d&&p.key!==p.key||d===p.key)return{id:e,list:k,index:a,entry:p}}return{id:e,
+list:k,index:-1,entry:void 0}}function l(a){this[0]={};this[1]=c();this.size=0;if(a){a=t(a);for(var d;!(d=a.next()).done;)d=d.value,this.set(d[0],d[1])}}if(function(){if(!b||typeof b!="function"||!b.prototype.entries||typeof Object.seal!="function")return!1;try{var a=Object.seal({x:4}),d=new b(t([[a,"s"]]));if(d.get(a)!="s"||d.size!=1||d.get({x:4})||d.set({x:4},"t")!=d||d.size!=2)return!1;var e=d.entries(),k=e.next();if(k.done||k.value[0]!=a||k.value[1]!="s")return!1;k=e.next();return k.done||k.value[0].x!=
+4||k.value[1]!="t"||!e.next().done?!1:!0}catch(p){return!1}}())return b;var m=new WeakMap;l.prototype.set=function(a,d){a=a===0?0:a;var e=h(this,a);e.list||(e.list=this[0][e.id]=[]);e.entry?e.entry.value=d:(e.entry={next:this[1],m:this[1].m,head:this[1],key:a,value:d},e.list.push(e.entry),this[1].m.next=e.entry,this[1].m=e.entry,this.size++);return this};l.prototype.delete=function(a){a=h(this,a);return a.entry&&a.list?(a.list.splice(a.index,1),a.list.length||delete this[0][a.id],a.entry.m.next=a.entry.next,
+a.entry.next.m=a.entry.m,a.entry.head=null,this.size--,!0):!1};l.prototype.clear=function(){this[0]={};this[1]=this[1].m=c();this.size=0};l.prototype.has=function(a){return!!h(this,a).entry};l.prototype.get=function(a){return(a=h(this,a).entry)&&a.value};l.prototype.entries=function(){return g(this,function(a){return[a.key,a.value]})};l.prototype.keys=function(){return g(this,function(a){return a.key})};l.prototype.values=function(){return g(this,function(a){return a.value})};l.prototype.forEach=
+function(a,d){for(var e=this.entries(),k;!(k=e.next()).done;)k=k.value,a.call(d,k[1],k[0],this)};l.prototype[Symbol.iterator]=l.prototype.entries;var f=0;return l});
+x("Set",function(b){function c(g){this.g=new Map;if(g){g=t(g);for(var h;!(h=g.next()).done;)this.add(h.value)}this.size=this.g.size}if(function(){if(!b||typeof b!="function"||!b.prototype.entries||typeof Object.seal!="function")return!1;try{var g=Object.seal({x:4}),h=new b(t([g]));if(!h.has(g)||h.size!=1||h.add(g)!=h||h.size!=1||h.add({x:4})!=h||h.size!=2)return!1;var l=h.entries(),m=l.next();if(m.done||m.value[0]!=g||m.value[1]!=g)return!1;m=l.next();return m.done||m.value[0]==g||m.value[0].x!=4||
+m.value[1]!=m.value[0]?!1:l.next().done}catch(f){return!1}}())return b;c.prototype.add=function(g){g=g===0?0:g;this.g.set(g,g);this.size=this.g.size;return this};c.prototype.delete=function(g){g=this.g.delete(g);this.size=this.g.size;return g};c.prototype.clear=function(){this.g.clear();this.size=0};c.prototype.has=function(g){return this.g.has(g)};c.prototype.entries=function(){return this.g.entries()};c.prototype.values=function(){return this.g.values()};c.prototype.keys=c.prototype.values;c.prototype[Symbol.iterator]=
+c.prototype.values;c.prototype.forEach=function(g,h){var l=this;this.g.forEach(function(m){return g.call(h,m,m,l)})};return c});(function(){function b(){return m?Promise.resolve(m):f?f:f=fetch("https://www.gstatic.com/bard-maui/resources/material-design-icon-names.804824289.json").then(function(a){if(!a.ok)throw Error("HTTP error! status: "+a.status+" fetching https://www.gstatic.com/bard-maui/resources/material-design-icon-names.804824289.json");return a.json()}).then(function(a){if(!Array.isArray(a))throw new TypeError("Fetched icon names from https://www.gstatic.com/bard-maui/resources/material-design-icon-names.804824289.json is not an array.");
+return m=a}).catch(function(a){console.error("IconChecker: Failed to load valid icon names from https://www.gstatic.com/bard-maui/resources/material-design-icon-names.804824289.json.",a);f=null;throw a;})}function c(a){var d,e,k,p;return I(new H(new B(function(n){switch(n.h){case 1:d=(a.textContent||"").trim();if(!d||a.classList.contains("js-replaced-missing-icon")&&d==="radio_button_unchecked")return n.return();e=window.getComputedStyle(a);if(e.display==="none"||e.visibility==="hidden")return n.return();
+n.l=2;var r=b();n.h=4;return{value:r};case 4:k=n.u;n.h=3;n.l=0;break;case 2:return n.l=0,n.i=null,console.warn('IconChecker: Skipping check for icon "'+d+'" as valid names could not be loaded.'),n.return();case 3:(p=k.includes(d))?a.classList.contains("js-replaced-missing-icon")&&a.classList.remove("js-replaced-missing-icon"):d==="radio_button_unchecked"&&a.classList.contains("js-replaced-missing-icon")||(a.textContent="radio_button_unchecked",a.classList.add("js-replaced-missing-icon")),n.h=0}})))}
+function g(a){a=a===void 0?document.body:a;a.querySelectorAll(l).forEach(function(d){c(d)})}function h(){b().catch(function(){});document.fonts.ready.then(function(){requestAnimationFrame(function(){g(document.body);(new MutationObserver(function(a){var d=new Set;a=t(a);for(var e=a.next();!e.done;e=a.next())if(e=e.value,e.type==="childList")e.addedNodes.forEach(function(p){p.nodeType===Node.ELEMENT_NODE&&(p.matches(l)&&d.add(p),p.querySelectorAll(l).forEach(function(n){d.add(n)}))});else if(e.type===
+"attributes"&&e.attributeName==="class"){var k=e.target;e.target.nodeType===Node.ELEMENT_NODE&&k.matches(l)&&d.add(k)}else e.type==="characterData"&&e.target.parentNode&&(e=e.target.parentNode,e.nodeType===Node.ELEMENT_NODE&&e.matches(l)&&d.add(e));d.size>0&&setTimeout(function(){d.forEach(function(p){c(p)})},500)})).observe(document.body,{childList:!0,subtree:!0,attributes:!0,attributeFilter:["class"],characterData:!0})})}).catch(function(a){console.error("IconChecker: Font loading error. Scanning icons anyway.",
+a);requestAnimationFrame(function(){g(document.body)})})}var l=["material-icons","material-symbols-outlined","material-symbols-rounded","material-symbols-sharp"].map(function(a){return"."+a}).join(","),m=null,f=null;document.readyState==="loading"?document.addEventListener("DOMContentLoaded",function(){h()}):h()})();}).call(this);
+
+</script>
+
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport">
+<title>Provi</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet">
+<style>
+    /* Optimization mobile */
+    html, body { 
+        overscroll-behavior-y: none; 
+        -webkit-tap-highlight-color: transparent;
+        height: 100%;
+        overflow: hidden;
+    }
+    
+    /* Smooth Scrolling for iOS */
+    .overflow-y-auto {
+        -webkit-overflow-scrolling: touch;
+    }
+
+    /* Safe Area Support */
+    .pb-safe {
+        padding-bottom: env(safe-area-inset-bottom);
+    }
+
+    ::-webkit-scrollbar { width: 6px; }
+    ::-webkit-scrollbar-track { background: transparent; }
+    ::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 4px; }
+
+    /* Animations & Interactions */
+    .drag-target { transition: all 0.2s ease; }
+    .drag-target.drag-over { background-color: #ecfdf5; border-color: #10b981; transform: scale(1.02); }
+    .mobile-tab-btn.active { color: #059669; }
+    .mobile-tab-btn.active .material-symbols-outlined { font-variation-settings: 'FILL' 1; }
+    .checkbox-bounce:checked { animation: bounce 0.2s; }
+    @keyframes bounce { 0% { transform: scale(1); } 50% { transform: scale(1.2); } 100% { transform: scale(1); } }
+    .animate-fade-in { animation: fadeIn 0.3s ease-out; }
+    @keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+
+    /* Touch Optimization */
+    button, a, input[type="checkbox"], input[type="range"] {
+        touch-action: manipulation;
+    }
+
+    /* Slider */
+    input[type=range] { -webkit-appearance: none; background: transparent; }
+    input[type=range]::-webkit-slider-thumb { -webkit-appearance: none; height: 16px; width: 16px; border-radius: 50%; background: #10b981; cursor: pointer; margin-top: -6px; box-shadow: 0 1px 3px rgba(0,0,0,0.3); }
+    input[type=range]::-webkit-slider-runnable-track { width: 100%; height: 4px; cursor: pointer; background: #e2e8f0; border-radius: 2px; }
+</style>
+<link type="text/css" href="https://fonts.googleapis.com/css2?family=Google+Symbols:opsz,wght,FILL,GRAD,ROND@24,400,0,0,50&icon_names=link" rel="stylesheet"><style id="dyn-img-link-styles-di-script">
+      .dyn-img-link-wrapper-di-script {
+        anchor-scope: all;
+        display: contents;
+        position: relative;
+        z-index: 1;
+      }
+
+      .dyn-img-link-wrapper-di-script img {
+        anchor-name: --photo;
+        display: block;
+        max-width: 100%;
+      }
+
+      .dyn-img-link-di-script {
+        z-index: 999999;
+        background-color: rgba(0, 0, 0, 0.5);
+        border-radius: 9999px;
+        box-shadow: 0 1px 2px rgba(0,0,0,0.2);
+        color: white;
+        height: clamp(13px, calc(max(anchor-size(width), anchor-size(height)) * 0.3), 21px);
+        width: clamp(13px, calc(max(anchor-size(width), anchor-size(height)) * 0.3), 21px);
+        padding: 4px;
+        position: absolute;
+
+        bottom: anchor(bottom);
+        left: anchor(left);
+        margin-left: 10px;
+        margin-bottom: 10px;
+
+        transition: background-color 0.2s ease-in-out;
+      }
+
+      .dyn-img-link-di-script:hover {
+        background-color: rgba(0, 0, 0, 0.8);
+      }
+
+      .dyn-img-link-di-script span {
+        font-size: 14px;
+        vertical-align: top;
+      }
+
+      .dyn-img-attribution-button-di-script {
+        z-index: 999999;
+        background-color: rgba(0, 0, 0, 0.5);
+        border-radius: 9999px;
+        box-shadow: 0 1px 2px rgba(0,0,0,0.2);
+        color: white;
+        width: clamp(13px, calc(max(anchor-size(width), anchor-size(height)) * 0.3), 21px);
+        height: clamp(13px, calc(max(anchor-size(width), anchor-size(height)) * 0.3), 21px);
+        padding: 4px;
+
+        position: absolute;
+        position-anchor: --photo;
+        top: anchor(top);
+        right: anchor(right);
+        margin-top: 10px;
+        margin-right: 10px;
+
+        transition: background-color 0.2s ease-in-out;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+
+      .dyn-img-attribution-button-di-script:hover {
+        background-color: rgba(0, 0, 0, 0.8);
+      }
+
+      .dyn-img-attribution-button-di-script span {
+        font-size: 14px;
+        vertical-align: top;
+      }
+
+      .dyn-img-inline-attribution-di-script {
+        z-index: 999999;
+        font-size: 12px;
+        padding: 4px;
+        display: none;
+
+        position: absolute;
+        position-anchor: --photo;
+        bottom: anchor(bottom);
+        right: anchor(right);
+        margin-bottom: 8px;
+        margin-right: 8px;
+
+        max-width: 200px;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        text-align: right;
+
+        white-space: nowrap;
+        background-color: rgba(0, 0, 0, 0.8);
+        border-radius: 9999px;
+        box-shadow: 0 1px 2px rgba(0,0,0,0.2);
+        color: white;
+      }
+    </style></head>
+<body class="bg-slate-50 text-slate-800 h-[100dvh] flex flex-col font-sans overflow-hidden fixed inset-0">
+<div class="fixed bottom-0 left-0 right-0 bg-white z-[100] p-4 md:p-6 border-t border-slate-200 flex-col md:flex-row items-start md:items-center justify-between gap-4 shadow-[0_-4px_20px_rgba(0,0,0,0.1)] pb-safe md:pb-6" id="consent-banner">
+<div class="flex-1 space-y-2 mb-4 md:mb-0">
+<h4 class="font-bold text-slate-800 text-sm">Protection de la vie privée & Avertissement</h4>
+<p class="text-xs text-slate-600 leading-relaxed">
+            Nous utilisons votre géolocalisation pour afficher les spéciaux locaux. Vos données sont stockées localement.
+        </p>
+<div class="text-[10px] text-slate-500 bg-slate-50 p-2 rounded border border-slate-100">
+<strong class="text-slate-700">Note importante sur les prix :</strong> Il se peut que les prix affichés diffèrent une fois en magasin. Les prix peuvent varier selon les stocks, les promotions locales spécifiques ou des erreurs de mise à jour des circulaires.
+        </div>
+<a class="text-[10px] underline text-emerald-600 hover:text-emerald-700" href="#">Politique de confidentialité</a>
+</div>
+<div class="flex gap-3 w-full md:w-auto mt-2 md:mt-0 pb-4 md:pb-0">
+<button class="flex-1 md:flex-none bg-emerald-600 text-white px-6 py-3 md:py-2 rounded-lg text-sm font-bold hover:bg-emerald-700 transition-colors touch-manipulation" onclick="acceptConsent()">Accepter</button>
+<button class="flex-1 md:flex-none bg-slate-100 text-slate-600 px-6 py-3 md:py-2 rounded-lg text-sm font-medium hover:bg-slate-200 transition-colors touch-manipulation" onclick="declineConsent()">Refuser</button>
+</div>
+</div>
+<header class="bg-white border-b border-slate-200 h-14 md:h-16 flex items-center justify-between px-4 md:px-6 shadow-sm z-30 shrink-0 relative">
+<div class="flex items-center gap-2 md:gap-3">
+<div class="bg-emerald-600 text-white p-1.5 md:p-2 rounded-lg shadow-sm">
+<span class="material-symbols-outlined text-xl md:text-2xl">local_mall</span>
+</div>
+<div class="leading-tight">
+<h1 class="text-lg md:text-xl font-bold text-slate-800 tracking-tight">Provi</h1>
+<button class="text-[10px] md:text-xs text-slate-500 flex items-center gap-1 hover:text-emerald-600 transition-colors cursor-pointer text-left" id="locate-me-header-btn" onclick="requestLocation()">
+<span class="material-symbols-outlined text-[12px]" id="location-icon">location_on</span>
+<span id="location-status">Sainte-Marthe (Défaut)</span>
+</button>
+</div>
+</div>
+<div class="flex items-center gap-2 md:gap-3">
+<button class="text-slate-500 hover:bg-slate-100 p-2 rounded-full transition-colors touch-manipulation" onclick="rotateRecipes()" title="Nouvelles suggestions">
+<span class="material-symbols-outlined text-lg">refresh</span>
+</button>
+<button class="text-slate-500 hover:bg-slate-100 p-2 rounded-full transition-colors touch-manipulation" onclick="saveWeeklyPlan()" title="Sauvegarder">
+<span class="material-symbols-outlined text-lg">save</span>
+</button>
+<button class="text-slate-500 hover:bg-slate-100 p-2 rounded-full transition-colors touch-manipulation" onclick="loadWeeklyPlan()" title="Charger">
+<span class="material-symbols-outlined text-lg">folder_open</span>
+</button>
+<button class="text-emerald-600 bg-emerald-50 hover:bg-emerald-100 border border-emerald-200 p-2 rounded-full transition-colors touch-manipulation" onclick="downloadApp()" title="Télécharger le projet">
+<span class="material-symbols-outlined text-lg">download</span>
+</button>
+<button class="flex items-center gap-1.5 bg-orange-50 hover:bg-orange-100 text-slate-700 px-3 py-1.5 rounded-full transition-colors relative border border-orange-100 touch-manipulation" id="allergy-btn">
+<span class="material-symbols-outlined text-orange-500 text-lg">warning</span>
+<span class="text-xs font-bold text-orange-800 hidden md:inline">Filtres</span>
+<span class="absolute -top-1 -right-1 bg-red-500 text-white text-[9px] font-bold rounded-full w-4 h-4 flex items-center justify-center hidden shadow-sm border border-white" id="active-filters-badge">0</span>
+</button>
+</div>
+</header>
+<div class="flex-1 flex flex-col md:flex-row overflow-hidden relative" id="main-container">
+<div class="w-full flex flex-col md:w-1/3 md:border-r border-slate-200 bg-white h-full absolute inset-0 md:relative z-10 transition-transform duration-300 md:translate-x-0" id="panel-stores">
+<div class="p-4 bg-white border-b border-slate-200 sticky top-0 z-10 shadow-sm space-y-4">
+<div class="flex items-center justify-between">
+<h2 class="text-sm font-bold text-slate-800 uppercase tracking-wide flex items-center gap-2">
+<span class="material-symbols-outlined text-emerald-600">store</span> Épiceries
+            </h2>
+<label class="flex items-center gap-2 cursor-pointer group select-none touch-manipulation">
+<span class="text-[10px] text-slate-500 font-medium group-hover:text-emerald-600 transition-colors uppercase tracking-wide">Sélection Multiple</span>
+<div class="relative">
+<input class="peer sr-only" id="multi-store-toggle" type="checkbox">
+<div class="h-5 w-9 rounded-full bg-slate-200 shadow-inner transition-colors peer-checked:bg-emerald-500"></div>
+<div class="absolute top-0.5 left-0.5 h-4 w-4 rounded-full bg-white shadow-sm transition-transform peer-checked:translate-x-4"></div>
+</div>
+</label>
+</div>
+<div class="px-1">
+<div class="flex justify-between items-center mb-2">
+<span class="text-[10px] font-bold text-slate-500 uppercase tracking-wider flex items-center gap-1"><span class="material-symbols-outlined text-[14px] js-replaced-missing-icon">radio_button_unchecked</span> Rayon</span>
+<span class="text-xs font-bold text-emerald-600 bg-emerald-50 px-2 py-0.5 rounded-full border border-emerald-100" id="radius-label">15 km</span>
+</div>
+<input class="w-full h-1 bg-slate-200 rounded-lg appearance-none cursor-pointer accent-emerald-600 touch-manipulation" id="radius-slider" max="50" min="1" oninput="updateRadius(this.value)" step="1" type="range" value="15">
+</div>
+<button class="text-xs text-blue-600 hover:text-blue-700 flex items-center gap-1 w-full justify-center bg-blue-50 py-3 md:py-2 rounded-lg border border-blue-100 hover:bg-blue-100 transition-colors touch-manipulation" onclick="requestLocation()">
+<span class="material-symbols-outlined text-[14px]">my_location</span>
+<span>Mettre à jour ma position</span>
+</button>
+</div>
+<div class="flex-1 overflow-y-auto bg-slate-50 p-3 space-y-3 pb-[80px] md:pb-4" id="store-list">
+            <div onclick="toggleStore('superc')" class="bg-white border border-emerald-500 bg-emerald-50/30 p-3 rounded-xl cursor-pointer transition-all hover:shadow-md mb-2">
+                <div class="flex items-center gap-3">
+                    <span class="material-symbols-outlined text-emerald-600 text-2xl">radio_button_checked</span>
+                    <div>
+                        <div class="font-bold text-sm text-slate-800">Super C</div>
+                        <div class="text-[10px] text-slate-500 flex items-center gap-1"><span class="material-symbols-outlined text-[10px]">distance</span> 1.1 km</div>
+                    </div>
+                </div>
+            </div>
+            <div onclick="toggleStore('metro')" class="bg-white border border-slate-200 p-3 rounded-xl cursor-pointer transition-all hover:shadow-md mb-2">
+                <div class="flex items-center gap-3">
+                    <span class="material-symbols-outlined text-emerald-600 text-2xl">radio_button_unchecked</span>
+                    <div>
+                        <div class="font-bold text-sm text-slate-800">Metro</div>
+                        <div class="text-[10px] text-slate-500 flex items-center gap-1"><span class="material-symbols-outlined text-[10px]">distance</span> 1.1 km</div>
+                    </div>
+                </div>
+            </div>
+            <div onclick="toggleStore('maxi')" class="bg-white border border-slate-200 p-3 rounded-xl cursor-pointer transition-all hover:shadow-md mb-2">
+                <div class="flex items-center gap-3">
+                    <span class="material-symbols-outlined text-emerald-600 text-2xl">radio_button_unchecked</span>
+                    <div>
+                        <div class="font-bold text-sm text-slate-800">Maxi</div>
+                        <div class="text-[10px] text-slate-500 flex items-center gap-1"><span class="material-symbols-outlined text-[10px]">distance</span> 11.7 km</div>
+                    </div>
+                </div>
+            </div>
+            <div onclick="toggleStore('iga')" class="bg-white border border-slate-200 p-3 rounded-xl cursor-pointer transition-all hover:shadow-md mb-2">
+                <div class="flex items-center gap-3">
+                    <span class="material-symbols-outlined text-emerald-600 text-2xl">radio_button_unchecked</span>
+                    <div>
+                        <div class="font-bold text-sm text-slate-800">IGA</div>
+                        <div class="text-[10px] text-slate-500 flex items-center gap-1"><span class="material-symbols-outlined text-[10px]">distance</span> 5.4 km</div>
+                    </div>
+                </div>
+            </div>
+            <div onclick="toggleStore('costco')" class="bg-white border border-slate-200 p-3 rounded-xl cursor-pointer transition-all hover:shadow-md mb-2">
+                <div class="flex items-center gap-3">
+                    <span class="material-symbols-outlined text-emerald-600 text-2xl">radio_button_unchecked</span>
+                    <div>
+                        <div class="font-bold text-sm text-slate-800">Costco</div>
+                        <div class="text-[10px] text-slate-500 flex items-center gap-1"><span class="material-symbols-outlined text-[10px]">distance</span> 12.2 km</div>
+                    </div>
+                </div>
+            </div></div>
+</div>
+<div class="w-full flex flex-col md:w-1/3 md:border-r border-slate-200 bg-slate-50 h-full absolute inset-0 md:relative z-20 translate-x-full md:translate-x-0 transition-transform duration-300 hidden md:flex" id="panel-recipes">
+<div class="flex border-b border-slate-200 bg-white shadow-sm shrink-0">
+<button class="flex-1 py-3 text-sm font-semibold text-emerald-600 border-b-2 border-emerald-600 bg-emerald-50/50 transition-colors touch-manipulation" id="tab-recipes">Repas Suggérés</button>
+<button class="flex-1 py-3 text-sm font-semibold text-slate-500 hover:text-slate-700 transition-colors touch-manipulation" id="tab-specials">Circulaires</button>
+</div>
+<div class="flex-1 overflow-y-auto p-3 space-y-3 pb-[80px] md:pb-4" id="content-area">
+            <div onclick="openRecipeModal('r4')" class="bg-white p-3 rounded-xl border border-emerald-300 ring-1 ring-emerald-100 shadow-md flex gap-3 cursor-pointer hover:border-emerald-400 transition-all group mb-3 relative touch-manipulation">
+                <div class="absolute -top-2 -right-2 bg-red-500 text-white text-[9px] font-bold px-2 py-0.5 rounded-full shadow-sm z-10">Super Économie</div>
+                <img src="https://image.pollinations.ai/prompt/beef%20tacos%20hard%20shell%20lettuce%20cheese%20high%20quality%20food%20photography?width=320&height=240&nologo=true" class="w-24 h-24 object-cover rounded-lg bg-gray-200 shrink-0">
+                <div class="flex-1 min-w-0 flex flex-col justify-between">
+                    <div>
+                        <h4 class="font-bold text-sm text-slate-800 leading-tight mb-1 truncate group-hover:text-emerald-700">Soirée Tacos</h4>
+                        <div class="text-[10px] text-slate-500 flex items-center gap-1"><span class="material-symbols-outlined text-[10px]">schedule</span> 20 min</div>
+                        
+                    </div>
+                    <div class="mt-2 pt-2 border-t border-slate-100 text-[10px] text-emerald-700 leading-tight"><span class="font-bold flex items-center gap-1"><span class="material-symbols-outlined text-[12px]">savings</span> Rabais (5):</span> Bœuf haché, Coquilles Tacos, Fromage Cheddar, Salsa, Laitue</div>
+                </div>
+                <button class="self-end bg-emerald-50 text-emerald-600 hover:bg-emerald-600 hover:text-white rounded-full p-1.5 transition-colors touch-manipulation" onclick="event.stopPropagation(); openDaySelect('r4')">
+                    <span class="material-symbols-outlined text-lg">add</span>
+                </button>
+            </div>
+            <div onclick="openRecipeModal('r7')" class="bg-white p-3 rounded-xl border border-emerald-300 ring-1 ring-emerald-100 shadow-md flex gap-3 cursor-pointer hover:border-emerald-400 transition-all group mb-3 relative touch-manipulation">
+                <div class="absolute -top-2 -right-2 bg-red-500 text-white text-[9px] font-bold px-2 py-0.5 rounded-full shadow-sm z-10">Super Économie</div>
+                <img src="https://image.pollinations.ai/prompt/shepherds%20pie%20layered%20meat%20corn%20potatoes%20high%20quality%20food%20photography?width=320&height=240&nologo=true" class="w-24 h-24 object-cover rounded-lg bg-gray-200 shrink-0">
+                <div class="flex-1 min-w-0 flex flex-col justify-between">
+                    <div>
+                        <h4 class="font-bold text-sm text-slate-800 leading-tight mb-1 truncate group-hover:text-emerald-700">Pâté Chinois</h4>
+                        <div class="text-[10px] text-slate-500 flex items-center gap-1"><span class="material-symbols-outlined text-[10px]">schedule</span> 1h</div>
+                        
+                    </div>
+                    <div class="mt-2 pt-2 border-t border-slate-100 text-[10px] text-emerald-700 leading-tight"><span class="font-bold flex items-center gap-1"><span class="material-symbols-outlined text-[12px]">savings</span> Rabais (5):</span> Bœuf haché, Maïs en grains, Maïs en crème, Pommes de terre, Beurre</div>
+                </div>
+                <button class="self-end bg-emerald-50 text-emerald-600 hover:bg-emerald-600 hover:text-white rounded-full p-1.5 transition-colors touch-manipulation" onclick="event.stopPropagation(); openDaySelect('r7')">
+                    <span class="material-symbols-outlined text-lg">add</span>
+                </button>
+            </div>
+            <div onclick="openRecipeModal('r2')" class="bg-white p-3 rounded-xl border border-emerald-300 ring-1 ring-emerald-100 shadow-md flex gap-3 cursor-pointer hover:border-emerald-400 transition-all group mb-3 relative touch-manipulation">
+                <div class="absolute -top-2 -right-2 bg-red-500 text-white text-[9px] font-bold px-2 py-0.5 rounded-full shadow-sm z-10">Super Économie</div>
+                <img src="https://image.pollinations.ai/prompt/classic%20beef%20lasagna%20slice%20on%20plate%20high%20quality%20food%20photography?width=320&height=240&nologo=true" class="w-24 h-24 object-cover rounded-lg bg-gray-200 shrink-0">
+                <div class="flex-1 min-w-0 flex flex-col justify-between">
+                    <div>
+                        <h4 class="font-bold text-sm text-slate-800 leading-tight mb-1 truncate group-hover:text-emerald-700">Lasagne Classique</h4>
+                        <div class="text-[10px] text-slate-500 flex items-center gap-1"><span class="material-symbols-outlined text-[10px]">schedule</span> 1h 30</div>
+                        
+                    </div>
+                    <div class="mt-2 pt-2 border-t border-slate-100 text-[10px] text-emerald-700 leading-tight"><span class="font-bold flex items-center gap-1"><span class="material-symbols-outlined text-[12px]">savings</span> Rabais (4):</span> Bœuf haché, Pâtes Lasagne, Fromage Mozzarella, Sauce Tomate</div>
+                </div>
+                <button class="self-end bg-emerald-50 text-emerald-600 hover:bg-emerald-600 hover:text-white rounded-full p-1.5 transition-colors touch-manipulation" onclick="event.stopPropagation(); openDaySelect('r2')">
+                    <span class="material-symbols-outlined text-lg">add</span>
+                </button>
+            </div>
+            <div onclick="openRecipeModal('r1')" class="bg-white p-3 rounded-xl border border-slate-200 shadow-sm flex gap-3 cursor-pointer hover:border-emerald-400 transition-all group mb-3 relative touch-manipulation">
+                
+                <img src="https://image.pollinations.ai/prompt/General%20Tao%20Chicken%20bowl%20rice%20broccoli%20high%20quality%20food%20photography?width=320&height=240&nologo=true" class="w-24 h-24 object-cover rounded-lg bg-gray-200 shrink-0">
+                <div class="flex-1 min-w-0 flex flex-col justify-between">
+                    <div>
+                        <h4 class="font-bold text-sm text-slate-800 leading-tight mb-1 truncate group-hover:text-emerald-700">Poulet Général Tao</h4>
+                        <div class="text-[10px] text-slate-500 flex items-center gap-1"><span class="material-symbols-outlined text-[10px]">schedule</span> 45 min</div>
+                        
+                    </div>
+                    <div class="mt-2 pt-2 border-t border-slate-100 text-[10px] text-emerald-700 leading-tight"><span class="font-bold flex items-center gap-1"><span class="material-symbols-outlined text-[12px]">savings</span> Rabais (3):</span> Poitrines de poulet, Brocoli, Sauce Soja</div>
+                </div>
+                <button class="self-end bg-emerald-50 text-emerald-600 hover:bg-emerald-600 hover:text-white rounded-full p-1.5 transition-colors touch-manipulation" onclick="event.stopPropagation(); openDaySelect('r1')">
+                    <span class="material-symbols-outlined text-lg">add</span>
+                </button>
+            </div>
+            <div onclick="openRecipeModal('r3')" class="bg-white p-3 rounded-xl border border-slate-200 shadow-sm flex gap-3 cursor-pointer hover:border-emerald-400 transition-all group mb-3 relative touch-manipulation">
+                
+                <img src="https://image.pollinations.ai/prompt/maple%20glazed%20salmon%20fillet%20asparagus%20rice%20high%20quality%20food%20photography?width=320&height=240&nologo=true" class="w-24 h-24 object-cover rounded-lg bg-gray-200 shrink-0">
+                <div class="flex-1 min-w-0 flex flex-col justify-between">
+                    <div>
+                        <h4 class="font-bold text-sm text-slate-800 leading-tight mb-1 truncate group-hover:text-emerald-700">Saumon à l'Érable</h4>
+                        <div class="text-[10px] text-slate-500 flex items-center gap-1"><span class="material-symbols-outlined text-[10px]">schedule</span> 25 min</div>
+                        
+                    </div>
+                    <div class="mt-2 pt-2 border-t border-slate-100 text-[10px] text-emerald-700 leading-tight"><span class="font-bold flex items-center gap-1"><span class="material-symbols-outlined text-[12px]">savings</span> Rabais (3):</span> Filets de Saumon, Sirop d'érable, Sauce Soja</div>
+                </div>
+                <button class="self-end bg-emerald-50 text-emerald-600 hover:bg-emerald-600 hover:text-white rounded-full p-1.5 transition-colors touch-manipulation" onclick="event.stopPropagation(); openDaySelect('r3')">
+                    <span class="material-symbols-outlined text-lg">add</span>
+                </button>
+            </div>
+            <div onclick="openRecipeModal('r5')" class="bg-white p-3 rounded-xl border border-slate-200 shadow-sm flex gap-3 cursor-pointer hover:border-emerald-400 transition-all group mb-3 relative touch-manipulation">
+                
+                <img src="https://image.pollinations.ai/prompt/vegetarian%20bean%20chili%20bowl%20corn%20tomatoes%20high%20quality%20food%20photography?width=320&height=240&nologo=true" class="w-24 h-24 object-cover rounded-lg bg-gray-200 shrink-0">
+                <div class="flex-1 min-w-0 flex flex-col justify-between">
+                    <div>
+                        <h4 class="font-bold text-sm text-slate-800 leading-tight mb-1 truncate group-hover:text-emerald-700">Chili Végétarien</h4>
+                        <div class="text-[10px] text-slate-500 flex items-center gap-1"><span class="material-symbols-outlined text-[10px]">schedule</span> 50 min</div>
+                        
+                    </div>
+                    <div class="mt-2 pt-2 border-t border-slate-100 text-[10px] text-emerald-700 leading-tight"><span class="font-bold flex items-center gap-1"><span class="material-symbols-outlined text-[12px]">savings</span> Rabais (3):</span> Haricots Rouges, Tomates en dés, Maïs</div>
+                </div>
+                <button class="self-end bg-emerald-50 text-emerald-600 hover:bg-emerald-600 hover:text-white rounded-full p-1.5 transition-colors touch-manipulation" onclick="event.stopPropagation(); openDaySelect('r5')">
+                    <span class="material-symbols-outlined text-lg">add</span>
+                </button>
+            </div>
+            <div onclick="openRecipeModal('r6')" class="bg-white p-3 rounded-xl border border-slate-200 shadow-sm flex gap-3 cursor-pointer hover:border-emerald-400 transition-all group mb-3 relative touch-manipulation">
+                
+                <img src="https://image.pollinations.ai/prompt/tofu%20vegetable%20stir%20fry%20wok%20rice%20high%20quality%20food%20photography?width=320&height=240&nologo=true" class="w-24 h-24 object-cover rounded-lg bg-gray-200 shrink-0">
+                <div class="flex-1 min-w-0 flex flex-col justify-between">
+                    <div>
+                        <h4 class="font-bold text-sm text-slate-800 leading-tight mb-1 truncate group-hover:text-emerald-700">Sauté Tofu & Légumes</h4>
+                        <div class="text-[10px] text-slate-500 flex items-center gap-1"><span class="material-symbols-outlined text-[10px]">schedule</span> 30 min</div>
+                        
+                    </div>
+                    <div class="mt-2 pt-2 border-t border-slate-100 text-[10px] text-emerald-700 leading-tight"><span class="font-bold flex items-center gap-1"><span class="material-symbols-outlined text-[12px]">savings</span> Rabais (3):</span> Tofu Ferme, Brocoli, Sauce Soja</div>
+                </div>
+                <button class="self-end bg-emerald-50 text-emerald-600 hover:bg-emerald-600 hover:text-white rounded-full p-1.5 transition-colors touch-manipulation" onclick="event.stopPropagation(); openDaySelect('r6')">
+                    <span class="material-symbols-outlined text-lg">add</span>
+                </button>
+            </div></div>
+</div>
+<div class="w-full flex flex-col md:w-1/3 bg-white h-full absolute inset-0 md:relative z-20 translate-x-full md:translate-x-0 transition-transform duration-300 hidden md:flex" id="panel-plan">
+<div class="p-4 border-b border-slate-200 flex justify-between items-center bg-slate-50 shrink-0">
+<h2 class="font-bold text-slate-700 flex items-center gap-2">
+<span class="material-symbols-outlined text-emerald-600">calendar_month</span> Ma Semaine
+            </h2>
+<button class="text-xs text-red-500 font-bold uppercase hover:bg-red-50 px-2 py-1 rounded transition-colors touch-manipulation" onclick="clearPlan()">Effacer</button>
+</div>
+<div class="flex-1 overflow-y-auto p-3 pb-[140px] md:pb-4 space-y-2" id="weekly-slots">
+            <div class="flex items-center gap-2 mb-2">
+                <div class="w-8 text-[10px] font-bold text-slate-400 text-center uppercase">Lun</div>
+                <div class="flex-1 border border-dashed border-slate-300 bg-slate-50 rounded-lg p-2 min-h-[56px] relative transition-all flex items-center justify-between" ondrop="drop(event, 0)" ondragover="event.preventDefault()">
+                    <span class="text-[10px] text-slate-400 mx-auto">Glisser ou Ajouter</span>
+                </div>
+            </div>
+            <div class="flex items-center gap-2 mb-2">
+                <div class="w-8 text-[10px] font-bold text-slate-400 text-center uppercase">Mar</div>
+                <div class="flex-1 border border-dashed border-slate-300 bg-slate-50 rounded-lg p-2 min-h-[56px] relative transition-all flex items-center justify-between" ondrop="drop(event, 1)" ondragover="event.preventDefault()">
+                    <span class="text-[10px] text-slate-400 mx-auto">Glisser ou Ajouter</span>
+                </div>
+            </div>
+            <div class="flex items-center gap-2 mb-2">
+                <div class="w-8 text-[10px] font-bold text-slate-400 text-center uppercase">Mer</div>
+                <div class="flex-1 border border-dashed border-slate-300 bg-slate-50 rounded-lg p-2 min-h-[56px] relative transition-all flex items-center justify-between" ondrop="drop(event, 2)" ondragover="event.preventDefault()">
+                    <span class="text-[10px] text-slate-400 mx-auto">Glisser ou Ajouter</span>
+                </div>
+            </div>
+            <div class="flex items-center gap-2 mb-2">
+                <div class="w-8 text-[10px] font-bold text-slate-400 text-center uppercase">Jeu</div>
+                <div class="flex-1 border border-dashed border-slate-300 bg-slate-50 rounded-lg p-2 min-h-[56px] relative transition-all flex items-center justify-between" ondrop="drop(event, 3)" ondragover="event.preventDefault()">
+                    <span class="text-[10px] text-slate-400 mx-auto">Glisser ou Ajouter</span>
+                </div>
+            </div>
+            <div class="flex items-center gap-2 mb-2">
+                <div class="w-8 text-[10px] font-bold text-slate-400 text-center uppercase">Ven</div>
+                <div class="flex-1 border border-dashed border-slate-300 bg-slate-50 rounded-lg p-2 min-h-[56px] relative transition-all flex items-center justify-between" ondrop="drop(event, 4)" ondragover="event.preventDefault()">
+                    <span class="text-[10px] text-slate-400 mx-auto">Glisser ou Ajouter</span>
+                </div>
+            </div>
+            <div class="flex items-center gap-2 mb-2">
+                <div class="w-8 text-[10px] font-bold text-slate-400 text-center uppercase">Sam</div>
+                <div class="flex-1 border border-dashed border-slate-300 bg-slate-50 rounded-lg p-2 min-h-[56px] relative transition-all flex items-center justify-between" ondrop="drop(event, 5)" ondragover="event.preventDefault()">
+                    <span class="text-[10px] text-slate-400 mx-auto">Glisser ou Ajouter</span>
+                </div>
+            </div>
+            <div class="flex items-center gap-2 mb-2">
+                <div class="w-8 text-[10px] font-bold text-slate-400 text-center uppercase">Dim</div>
+                <div class="flex-1 border border-dashed border-slate-300 bg-slate-50 rounded-lg p-2 min-h-[56px] relative transition-all flex items-center justify-between" ondrop="drop(event, 6)" ondragover="event.preventDefault()">
+                    <span class="text-[10px] text-slate-400 mx-auto">Glisser ou Ajouter</span>
+                </div>
+            </div></div>
+<div class="p-4 border-t border-slate-200 bg-white md:bg-slate-50 absolute bottom-[60px] md:bottom-0 left-0 right-0 z-30 shadow-[0_-4px_6px_-1px_rgba(0,0,0,0.05)] md:shadow-none md:static pb-safe md:pb-4">
+<button class="w-full bg-emerald-600 hover:bg-emerald-700 text-white py-3 rounded-xl font-bold shadow-lg shadow-emerald-200 md:shadow-none flex items-center justify-center gap-2 active:scale-[0.98] transition-all touch-manipulation" onclick="generateShoppingList()">
+<span class="material-symbols-outlined">shopping_cart</span> Générer la liste
+            </button>
+</div>
+</div>
+</div>
+<nav class="md:hidden fixed bottom-0 left-0 right-0 bg-white border-t border-slate-200 flex justify-around items-center h-[60px] z-50 shadow-[0_-4px_10px_rgba(0,0,0,0.05)] pb-safe box-content">
+<button class="mobile-tab-btn active flex flex-col items-center justify-center w-full h-full text-slate-400 hover:bg-slate-50 transition-colors touch-manipulation" id="nav-stores" onclick="switchMobileTab('stores')">
+<span class="material-symbols-outlined text-2xl mb-0.5">storefront</span> <span class="text-[10px] font-medium">Épiceries</span>
+</button>
+<button class="mobile-tab-btn flex flex-col items-center justify-center w-full h-full text-slate-400 hover:bg-slate-50 transition-colors touch-manipulation" id="nav-recipes" onclick="switchMobileTab('recipes')">
+<span class="material-symbols-outlined text-2xl mb-0.5">restaurant</span> <span class="text-[10px] font-medium">Repas</span>
+</button>
+<button class="mobile-tab-btn flex flex-col items-center justify-center w-full h-full text-slate-400 hover:bg-slate-50 transition-colors touch-manipulation" id="nav-plan" onclick="switchMobileTab('plan')">
+<span class="material-symbols-outlined text-2xl mb-0.5">event_note</span> <span class="text-[10px] font-medium">Plan</span>
+</button>
+</nav>
+<div class="fixed inset-0 bg-slate-900/60 hidden z-[60] flex items-end md:items-center justify-center backdrop-blur-sm" id="list-modal">
+<div class="bg-white rounded-t-2xl md:rounded-2xl w-full max-w-lg h-[90dvh] md:h-[85vh] flex flex-col shadow-2xl animate-slide-up md:animate-fade-in">
+<div class="p-4 border-b border-slate-100 flex justify-between items-center bg-emerald-50 shrink-0">
+<div>
+<h3 class="font-bold text-lg text-emerald-900 flex items-center gap-2">
+<span class="material-symbols-outlined">receipt_long</span> Liste d'épicerie
+                </h3>
+<p class="text-xs text-emerald-700" id="list-total-cost">Total estimé: 0.00 $</p>
+</div>
+<button class="p-2 text-slate-400 hover:bg-emerald-100 rounded-full touch-manipulation" onclick="document.getElementById('list-modal').classList.add('hidden')">
+<span class="material-symbols-outlined">close</span>
+</button>
+</div>
+<div class="p-3 bg-slate-50 border-b border-slate-200 flex gap-2">
+<input class="flex-1 border border-slate-300 rounded-lg px-3 py-2 text-base md:text-sm focus:outline-none focus:border-emerald-500" id="manual-item-input" placeholder="Ajouter un item (ex: Lait)" type="text">
+<button class="bg-emerald-600 text-white px-4 py-2 rounded-lg text-sm font-bold hover:bg-emerald-700 touch-manipulation" onclick="addManualItem()">
+<span class="material-symbols-outlined text-lg">add</span>
+</button>
+</div>
+<div class="flex-1 overflow-y-auto p-5" id="shopping-list-content"></div>
+<div class="p-4 bg-slate-50 border-t border-slate-100 flex gap-3 shrink-0 pb-safe md:pb-4">
+<button class="flex-1 py-3 text-slate-600 bg-white border border-slate-200 rounded-xl font-medium active:bg-slate-100 touch-manipulation" onclick="copyList()">Copier</button>
+<button class="flex-[2] bg-emerald-600 text-white py-3 rounded-xl font-bold active:bg-emerald-700 touch-manipulation" onclick="document.getElementById('list-modal').classList.add('hidden')">Terminé</button>
+</div>
+</div>
+</div>
+<div class="fixed inset-0 bg-slate-900/60 z-[70] flex items-center justify-center backdrop-blur-sm px-4 hidden" id="recipe-modal">
+<div class="bg-white rounded-2xl w-full max-w-lg max-h-[90dvh] overflow-hidden shadow-2xl animate-fade-in flex flex-col">
+<div class="p-4 border-b border-slate-100 flex justify-between items-center bg-emerald-50 shrink-0">
+<h3 class="font-bold text-lg text-emerald-900 truncate pr-4" id="recipe-modal-title">Poulet Général Tao</h3>
+<button class="p-2 text-slate-400 hover:bg-emerald-100 rounded-full touch-manipulation" onclick="closeRecipeModal()">
+<span class="material-symbols-outlined">close</span>
+</button>
+</div>
+<div class="flex-1 overflow-y-auto p-0">
+<div class="w-full h-48 bg-gray-100 relative">
+<img alt="" class="w-full h-full object-cover" id="recipe-modal-image" src="https://image.pollinations.ai/prompt/General%20Tao%20Chicken%20bowl%20rice%20broccoli%20high%20quality%20food%20photography?width=320&height=240&nologo=true">
+</div>
+<div class="p-5">
+<div class="flex items-center gap-3 mb-5 text-sm text-slate-500">
+<span class="flex items-center gap-1 bg-slate-100 px-2.5 py-1 rounded-full font-medium text-slate-600"><span class="material-symbols-outlined text-sm">schedule</span> <span id="recipe-modal-time">45 min</span></span>
+<span class="hidden gap-1 bg-slate-100 px-2.5 py-1 rounded-full font-medium text-slate-600" id="recipe-modal-tags"></span>
+</div>
+<h4 class="font-bold text-slate-800 text-md mb-3 flex items-center gap-2 border-b border-slate-100 pb-2">
+<span class="material-symbols-outlined text-emerald-600">grocery</span> Ingrédients
+                    <span class="text-[10px] font-normal text-slate-400 ml-auto bg-slate-50 px-2 py-1 rounded">Cochez pour ajouter</span>
+</h4>
+<ul class="space-y-3 mb-6 text-sm text-slate-700" id="recipe-modal-ingredients"><li class="flex items-center gap-3 p-2 hover:bg-slate-50 rounded cursor-pointer touch-manipulation" onclick="toggleIng(0)"><input type="checkbox" id="ing-check-0" class="w-4 h-4 text-emerald-600 rounded checkbox-bounce" checked="" onclick="event.stopPropagation()"><span class="text-sm text-slate-700 ">1.5 lb Poitrines de poulet <span class="text-[10px] text-emerald-600 font-bold ml-1 bg-emerald-50 px-1 rounded">Spécial: 3.99$ (Super C)</span> </span></li><li class="flex items-center gap-3 p-2 hover:bg-slate-50 rounded cursor-pointer touch-manipulation" onclick="toggleIng(1)"><input type="checkbox" id="ing-check-1" class="w-4 h-4 text-emerald-600 rounded checkbox-bounce" checked="" onclick="event.stopPropagation()"><span class="text-sm text-slate-700 ">0.5 tasse Fécule de maïs  </span></li><li class="flex items-center gap-3 p-2 hover:bg-slate-50 rounded cursor-pointer touch-manipulation" onclick="toggleIng(2)"><input type="checkbox" id="ing-check-2" class="w-4 h-4 text-emerald-600 rounded checkbox-bounce" checked="" onclick="event.stopPropagation()"><span class="text-sm text-slate-700 ">1 tête Brocoli <span class="text-[10px] text-emerald-600 font-bold ml-1 bg-emerald-50 px-1 rounded">Spécial: 1.99$ (Super C)</span> </span></li><li class="flex items-center gap-3 p-2 hover:bg-slate-50 rounded cursor-pointer touch-manipulation" onclick="toggleIng(3)"><input type="checkbox" id="ing-check-3" class="w-4 h-4 text-emerald-600 rounded checkbox-bounce" checked="" onclick="event.stopPropagation()"><span class="text-sm text-slate-700 ">1.5 tasse Riz  </span></li><li class="flex items-center gap-3 p-2 hover:bg-slate-50 rounded cursor-pointer touch-manipulation" onclick="toggleIng(4)"><input type="checkbox" id="ing-check-4" class="w-4 h-4 text-emerald-600 rounded checkbox-bounce" checked="" onclick="event.stopPropagation()"><span class="text-sm text-slate-700 ">0.5 tasse Sauce Soja <span class="text-[10px] text-emerald-600 font-bold ml-1 bg-emerald-50 px-1 rounded">Spécial: 2.99$ (Super C)</span> </span></li><li class="flex items-center gap-3 p-2 hover:bg-slate-50 rounded cursor-pointer touch-manipulation" onclick="toggleIng(5)"><input type="checkbox" id="ing-check-5" class="w-4 h-4 text-emerald-600 rounded checkbox-bounce" checked="" onclick="event.stopPropagation()"><span class="text-sm text-slate-700 ">0.25 tasse Sucre  </span></li><li class="flex items-center gap-3 p-2 hover:bg-slate-50 rounded cursor-pointer touch-manipulation" onclick="toggleIng(6)"><input type="checkbox" id="ing-check-6" class="w-4 h-4 text-emerald-600 rounded checkbox-bounce" onclick="event.stopPropagation()"><span class="text-sm text-slate-700 italic text-slate-500">1 c.à.s. Graines de sésame  <span class="text-[10px] bg-slate-100 px-1 rounded ml-1">Option</span></span></li><li class="flex items-center gap-3 p-2 hover:bg-slate-50 rounded cursor-pointer touch-manipulation" onclick="toggleIng(7)"><input type="checkbox" id="ing-check-7" class="w-4 h-4 text-emerald-600 rounded checkbox-bounce" onclick="event.stopPropagation()"><span class="text-sm text-slate-700 italic text-slate-500">2 u Oignons verts  <span class="text-[10px] bg-slate-100 px-1 rounded ml-1">Option</span></span></li></ul>
+<h4 class="font-bold text-slate-800 text-md mb-3 flex items-center gap-2 border-b border-slate-100 pb-2">
+<span class="material-symbols-outlined text-emerald-600">menu_book</span> Préparation
+                </h4>
+<ol class="space-y-4 text-sm text-slate-600 list-decimal pl-4 marker:text-emerald-600 marker:font-bold leading-relaxed" id="recipe-modal-instructions"><li class="pl-1 pb-3">Coupe le poulet en cubes de 2 cm. C'est plus facile à manger!</li><li class="pl-1 pb-3">Dans un bol, enrobe les cubes avec 1/2 tasse de fécule de maïs.</li><li class="pl-1 pb-3">Chauffe de l'huile dans une poêle à feu moyen-fort. Cuis le poulet 7 min pour qu'il soit doré.</li><li class="pl-1 pb-3">Sauce: Mélange 1/2 tasse de sauce soja, vinaigre, 1/4 tasse de sucre, ail, gingembre.</li><li class="pl-1 pb-3">Verse la sauce sur le poulet cuit. Laisse bouillir 2 min pour que ça épaississe.</li><li class="pl-1 pb-3">Sers chaud avec 1.5 tasse de riz et le brocoli vapeur.</li></ol>
+</div>
+</div>
+<div class="p-4 bg-slate-50 border-t border-slate-100 shrink-0 pb-safe md:pb-4">
+<button class="w-full bg-emerald-600 hover:bg-emerald-700 text-white py-3 rounded-xl font-bold active:scale-[0.98] transition-transform flex items-center justify-center gap-2 touch-manipulation" id="recipe-modal-add-btn">
+<span class="material-symbols-outlined">add_circle</span> Ajouter au plan
+            </button>
+</div>
+</div>
+</div>
+<div class="fixed inset-0 bg-slate-900/60 hidden z-[80] flex items-center justify-center backdrop-blur-sm px-4" id="day-select-modal">
+<div class="bg-white rounded-2xl w-full max-w-sm overflow-hidden shadow-2xl animate-fade-in">
+<div class="p-4 border-b border-slate-100 text-center bg-slate-50">
+<h3 class="font-bold text-lg text-slate-800">Choisir une journée</h3>
+<p class="text-xs text-slate-500" id="day-select-recipe-name">Recipe Name</p>
+</div>
+<div class="p-4 grid grid-cols-2 gap-2" id="day-buttons"></div>
+<div class="p-3 border-t border-slate-100">
+<button class="w-full py-3 text-slate-500 font-medium hover:bg-slate-50 rounded-lg touch-manipulation" onclick="closeDayModal()">Annuler</button>
+</div>
+</div>
+</div>
+<div class="fixed inset-0 bg-slate-900/60 hidden z-[60] flex items-end md:items-center justify-center backdrop-blur-sm transition-opacity" id="allergy-modal">
+<div class="bg-white rounded-t-2xl md:rounded-2xl w-full max-w-md max-h-[90dvh] overflow-hidden flex flex-col shadow-2xl animate-slide-up md:animate-fade-in">
+<div class="p-4 border-b border-slate-100 flex justify-between items-center bg-orange-50 shrink-0">
+<h3 class="font-bold text-lg text-slate-800 flex items-center gap-2">
+<span class="material-symbols-outlined text-orange-500">warning</span>
+<span>Préférences Alimentaires</span>
+</h3>
+<button class="p-2 text-slate-400 hover:bg-orange-100 rounded-full touch-manipulation" onclick="document.getElementById('allergy-modal').classList.add('hidden')">
+<span class="material-symbols-outlined">close</span>
+</button>
+</div>
+<div class="p-5 space-y-3 overflow-y-auto">
+<div class="bg-blue-50 p-3 rounded-lg border border-blue-100 mb-2">
+<label class="block text-xs font-bold text-blue-800 uppercase mb-1" for="custom-restriction">Restrictions Personnalisées</label>
+<textarea class="w-full text-base md:text-sm p-2 rounded border border-blue-200 focus:ring-2 focus:ring-blue-400 focus:outline-none" id="custom-restriction" placeholder="Ex: Végétarien, pas de porc, sans coriandre..." rows="2"></textarea>
+</div>
+<p class="text-sm text-slate-500 font-bold mt-4">Allergies courantes :</p>
+<div class="grid grid-cols-1 gap-2">
+<label class="flex items-center justify-between p-3 rounded-xl border border-slate-200 active:bg-slate-50 cursor-pointer hover:bg-slate-50 touch-manipulation">
+<span class="flex items-center gap-3 font-medium text-slate-700"><span class="material-symbols-outlined text-amber-600">bakery_dining</span> Gluten / Blé</span>
+<input class="allergy-checkbox w-5 h-5 text-emerald-600 rounded border-gray-300 focus:ring-emerald-500" type="checkbox" value="gluten">
+</label>
+<label class="flex items-center justify-between p-3 rounded-xl border border-slate-200 active:bg-slate-50 cursor-pointer hover:bg-slate-50 touch-manipulation">
+<span class="flex items-center gap-3 font-medium text-slate-700"><span class="material-symbols-outlined text-blue-600">water_drop</span> Produits laitiers</span>
+<input class="allergy-checkbox w-5 h-5 text-emerald-600 rounded border-gray-300 focus:ring-emerald-500" type="checkbox" value="dairy">
+</label>
+<label class="flex items-center justify-between p-3 rounded-xl border border-slate-200 active:bg-slate-50 cursor-pointer hover:bg-slate-50 touch-manipulation">
+<span class="flex items-center gap-3 font-medium text-slate-700"><span class="material-symbols-outlined text-stone-600">grain</span> Arachides / Noix</span>
+<input class="allergy-checkbox w-5 h-5 text-emerald-600 rounded border-gray-300 focus:ring-emerald-500" type="checkbox" value="nuts">
+</label>
+</div>
+</div>
+<div class="p-4 bg-slate-50 border-t border-slate-100 shrink-0 pb-safe md:pb-4">
+<button class="w-full bg-slate-800 text-white py-3 rounded-xl font-bold active:scale-[0.98] transition-transform touch-manipulation" onclick="updateAllergies()">Appliquer</button>
+</div>
+</div>
+</div>
+<script>
+    // --- DATA ---
+    const stores = [
+      { id: 'superc', name: 'Super C', lat: 45.5342, lng: -73.9458, specials: { 'poulet': 3.99, 'riz': 10.00, 'brocoli': 1.99, 'sauce soja': 2.99, 'sucre': 1.50, 'boeuf': 4.99, 'pates': 1.00, 'sauce tomate': 2.50, 'fromage': 4.99, 'saumon': 11.99, 'sirop': 6.99, 'tacos': 3.00, 'salsa': 2.99, 'laitue': 1.99, 'haricots': 1.29, 'tomates': 1.49, 'mais': 1.25, 'oignon': 1.99, 'poivron': 2.99, 'tofu': 2.99, 'pommes de terre': 2.99, 'beurre': 4.99 } },
+      { id: 'metro', name: 'Metro', lat: 45.5358, lng: -73.9432, specials: { 'saumon': 8.99, 'asperges': 2.99, 'riz': 11.00, 'sirop': 7.50, 'chou': 1.99, 'feta': 4.99, 'canneberges': 2.50, 'noix': 3.99, 'tofu': 3.99, 'sauce soja': 3.50, 'poivron': 1.99, 'brocoli': 2.99, 'boeuf': 5.99, 'pates': 1.50, 'sauce tomate': 2.50, 'poulet': 6.99, 'fromage': 4.99, 'tacos': 3.50, 'laitue': 2.50, 'haricots': 1.50, 'tomates': 1.99, 'mais': 1.50 } },
+      { id: 'maxi', name: 'Maxi', lat: 45.6100, lng: -73.8400, specials: { 'boeuf': 3.49, 'sauce tomate': 2.00, 'pates': 1.25, 'fromage': 4.50, 'poulet': 5.99, 'riz': 9.99, 'brocoli': 2.50, 'dinde': 1.49, 'carottes': 1.99, 'oignon': 1.99, 'patates': 2.99, 'saumon': 10.00, 'sirop': 7.00, 'asperges': 3.50, 'haricots': 1.50, 'tomates': 1.25 } },
+      { id: 'iga', name: 'IGA', lat: 45.5295, lng: -74.0040, specials: { 'beurre': 4.99, 'bacon': 3.99, 'oeufs': 3.50, 'croute': 2.99, 'tofu': 2.99, 'riz': 11.50, 'poivron': 2.50, 'pain': 2.50, 'boeuf': 5.49, 'pates': 1.75, 'fromage': 5.50, 'poulet': 6.49, 'brocoli': 2.25, 'tacos': 3.99, 'salsa': 3.50 } },
+      { id: 'adonis', name: 'Marché Adonis', lat: 45.5500, lng: -73.6600, specials: { 'poulet': 4.99, 'riz': 12.99, 'feta': 5.99, 'pita': 2.00 } },
+      { id: 'costco', name: 'Costco', lat: 45.6180, lng: -73.8450, specials: { 'boeuf': 15.99, 'poulet': 9.99, 'saumon': 25.00 } }
+    ];
+    const priceDB = { 'poulet': 7.99, 'brocoli': 2.50, 'riz': 0.50, 'sauce soja': 4.00, 'sucre': 0.20, 'fecule': 0.50, 'boeuf': 6.99, 'pates': 2.00, 'fromage': 7.00, 'sauce tomate': 3.00, 'saumon': 15.00, 'sirop': 8.00, 'asperges': 4.99, 'tacos': 3.50, 'salsa': 4.00, 'laitue': 2.99, 'haricots': 1.79, 'tomates': 1.99, 'mais': 1.50, 'oignon': 0.80, 'poivron': 1.50, 'tofu': 3.99, 'patates': 4.00, 'beurre': 6.50, 'lait': 2.50, 'farine': 3.00, 'bacon': 6.00, 'oeufs': 4.50, 'creme': 4.00, 'croute': 3.50, 'pain': 4.00, 'carottes': 1.99, 'chou': 2.99, 'feta': 6.00, 'canneberges': 3.00, 'noix': 5.00, 'vinaigre': 2.00, 'ail': 0.50, 'gingembre': 1.00, 'epice': 1.00, 'citron': 0.75, 'avocat': 2.00, 'pita': 3.00 };
+
+    // Updated: Recipes with Teen-Friendly Instructions (Explicit quantities/times)
+    const allRecipes = [
+      { 
+        id: 'r1', title: 'Poulet Général Tao', image: 'https://image.pollinations.ai/prompt/General%20Tao%20Chicken%20bowl%20rice%20broccoli%20high%20quality%20food%20photography?width=320&height=240&nologo=true', time: '45 min', tags: ['volaille', 'asiatique'],
+        instructions: ["Coupe le poulet en cubes de 2 cm. C'est plus facile à manger!", "Dans un bol, enrobe les cubes avec 1/2 tasse de fécule de maïs.", "Chauffe de l'huile dans une poêle à feu moyen-fort. Cuis le poulet 7 min pour qu'il soit doré.", "Sauce: Mélange 1/2 tasse de sauce soja, vinaigre, 1/4 tasse de sucre, ail, gingembre.", "Verse la sauce sur le poulet cuit. Laisse bouillir 2 min pour que ça épaississe.", "Sers chaud avec 1.5 tasse de riz et le brocoli vapeur."],
+        ingredients: [{name:'Poitrines de poulet', amount:1.5, unit:'lb', search:'poulet'}, {name:'Fécule de maïs', amount:0.5, unit:'tasse', search:'fecule'}, {name:'Brocoli', amount:1, unit:'tête', search:'brocoli'}, {name:'Riz', amount:1.5, unit:'tasse', search:'riz'}, {name:'Sauce Soja', amount:0.5, unit:'tasse', search:'sauce soja'}, {name:'Sucre', amount:0.25, unit:'tasse', search:'sucre'}],
+        optional: [{name:'Graines de sésame', amount:1, unit:'c.à.s.', search:'epice'}, {name:'Oignons verts', amount:2, unit:'u', search:'oignon'}]
+      },
+      {
+        id: 'r2', title: 'Lasagne Classique', image: 'https://image.pollinations.ai/prompt/classic%20beef%20lasagna%20slice%20on%20plate%20high%20quality%20food%20photography?width=320&height=240&nologo=true', time: '1h 30', tags: ['viande', 'pâtes'],
+        instructions: ["Allume ton four à 375°F (190°C).", "Cuis 1.5 lb de bœuf haché à la poêle jusqu'à ce qu'il soit brun. Égoutte le gras.", "Ajoute 2 pots de sauce tomate à la viande. Laisse mijoter 10 min.", "Dans un grand plat: mets un peu de sauce, une couche de pâtes, puis du fromage.", "Répète les étages et finis avec beaucoup de fromage (3 tasses au total)!", "Mets au four 45 min. Attends 10 min avant de manger."],
+        ingredients: [{name:'Bœuf haché', amount:1.5, unit:'lb', search:'boeuf'}, {name:'Pâtes Lasagne', amount:1, unit:'boîte', search:'pates'}, {name:'Fromage Mozzarella', amount:3, unit:'tasses', search:'fromage'}, {name:'Sauce Tomate', amount:2, unit:'pots', search:'sauce tomate'}],
+        optional: [{name:'Parmesan', amount:0.5, unit:'tasse', search:'fromage'}, {name:'Basilic frais', amount:1, unit:'bouquet', search:'epice'}]
+      },
+      {
+        id: 'r3', title: 'Saumon à l\'Érable', image: 'https://image.pollinations.ai/prompt/maple%20glazed%20salmon%20fillet%20asparagus%20rice%20high%20quality%20food%20photography?width=320&height=240&nologo=true', time: '25 min', tags: ['poisson', 'rapide'],
+        instructions: ["Préchauffe le four à 400°F (200°C).", "Mélange 1/4 tasse de sirop d'érable, 2 c.à.s. de sauce soja et de l'ail.", "Mets les 4 filets de saumon sur une plaque avec du papier parchemin. Badigeonne de sauce.", "Cuis au four 12 à 15 minutes (la chair doit se défaire).", "Sers avec le riz cuit et les asperges."],
+        ingredients: [{name:'Filets de Saumon', amount:4, unit:'u', search:'saumon'}, {name:'Sirop d\'érable', amount:0.25, unit:'tasse', search:'sirop'}, {name:'Asperges', amount:1, unit:'botte', search:'asperges'}, {name:'Riz', amount:1, unit:'tasse', search:'riz'}, {name:'Sauce Soja', amount:2, unit:'c.à.s.', search:'sauce soja'}],
+        optional: [{name:'Zeste de citron', amount:1, unit:'u', search:'citron'}]
+      },
+      {
+        id: 'r4', title: 'Soirée Tacos', image: 'https://image.pollinations.ai/prompt/beef%20tacos%20hard%20shell%20lettuce%20cheese%20high%20quality%20food%20photography?width=320&height=240&nologo=true', time: '20 min', tags: ['viande', 'mexicain'],
+        instructions: ["Fais cuire 1 lb de bœuf haché dans une poêle à feu moyen.", "Ajoute les épices à tacos et un petit peu d'eau. Mijote 5 min.", "Pendant ce temps, coupe la laitue et râpe 1 tasse de fromage.", "Chauffe les coquilles 3 min au four pour qu'elles croustillent.", "Mets tout sur la table et assemble tes tacos!"],
+        ingredients: [{name:'Bœuf haché', amount:1, unit:'lb', search:'boeuf'}, {name:'Coquilles Tacos', amount:1, unit:'boîte', search:'tacos'}, {name:'Fromage Cheddar', amount:1, unit:'tasse', search:'fromage'}, {name:'Salsa', amount:1, unit:'pot', search:'salsa'}, {name:'Laitue', amount:0.5, unit:'tête', search:'laitue'}],
+        optional: [{name:'Crème sure', amount:1, unit:'pot', search:'creme'}]
+      },
+      {
+        id: 'r5', title: 'Chili Végétarien', image: 'https://image.pollinations.ai/prompt/vegetarian%20bean%20chili%20bowl%20corn%20tomatoes%20high%20quality%20food%20photography?width=320&height=240&nologo=true', time: '50 min', tags: ['vege', 'mijote'],
+        instructions: ["Coupe 1 oignon et 1 poivron en petits dés.", "Fais-les revenir dans une casserole avec de l'huile 5 min.", "Ajoute les tomates, les 2 conserves de haricots (rincés!), le maïs et la poudre de chili.", "Porte à ébullition (grosses bulles), puis baisse le feu au minimum.", "Laisse mijoter 30 minutes. C'est prêt!"],
+        ingredients: [{name:'Haricots Rouges', amount:2, unit:'conserves', search:'haricots'}, {name:'Tomates en dés', amount:1, unit:'conserve', search:'tomates'}, {name:'Maïs', amount:1, unit:'conserve', search:'mais'}, {name:'Oignon', amount:1, unit:'u', search:'oignon'}, {name:'Poivron', amount:1, unit:'u', search:'poivron'}],
+        optional: [{name:'Avocat', amount:1, unit:'u', search:'avocat'}]
+      },
+      {
+        id: 'r6', title: 'Sauté Tofu & Légumes', image: 'https://image.pollinations.ai/prompt/tofu%20vegetable%20stir%20fry%20wok%20rice%20high%20quality%20food%20photography?width=320&height=240&nologo=true', time: '30 min', tags: ['vege', 'asiatique'],
+        instructions: ["Sèche le tofu avec un papier absorbant, puis coupe-le en cubes.", "Fais dorer le tofu dans une poêle avec de l'huile (5 min).", "Ajoute le brocoli et le poivron coupés. Cuis encore 5 min.", "Verse 3 c.à.s. de sauce soja et mélange bien.", "Sers chaud sur un bol de riz."],
+        ingredients: [{name:'Tofu Ferme', amount:1, unit:'bloc', search:'tofu'}, {name:'Brocoli', amount:1, unit:'tête', search:'brocoli'}, {name:'Poivron', amount:1, unit:'u', search:'poivron'}, {name:'Riz', amount:1, unit:'tasse', search:'riz'}, {name:'Sauce Soja', amount:3, unit:'c.à.s.', search:'sauce soja'}],
+        optional: [{name:'Noix de cajou', amount:0.5, unit:'tasse', search:'noix'}]
+      },
+      {
+        id: 'r7', title: 'Pâté Chinois', image: 'https://image.pollinations.ai/prompt/shepherds%20pie%20layered%20meat%20corn%20potatoes%20high%20quality%20food%20photography?width=320&height=240&nologo=true', time: '1h', tags: ['viande', 'classique'],
+        instructions: ["Préchauffe le four à 375°F (190°C).", "Pèle et fais bouillir 6 pommes de terre. Pile-les avec 1/4 tasse de beurre.", "Cuis 1.5 lb de bœuf haché dans une poêle.", "Fais des étages dans un plat: Viande au fond, Maïs au milieu, Purée sur le dessus.", "Cuire au four 30 minutes."],
+        ingredients: [{name:'Bœuf haché', amount:1.5, unit:'lb', search:'boeuf'}, {name:'Maïs en grains', amount:1, unit:'conserve', search:'mais'}, {name:'Maïs en crème', amount:1, unit:'conserve', search:'mais'}, {name:'Pommes de terre', amount:6, unit:'u', search:'pommes de terre'}, {name:'Beurre', amount:0.25, unit:'tasse', search:'beurre'}],
+        optional: [{name:'Ketchup', amount:1, unit:'bouteille', search:'condiment'}]
+      }
+    ];
+
+    // --- Variables ---
+    let selectedStores = new Set(['superc']);
+    let multiStoreMode = false;
+    let weeklyPlan = Array(7).fill(null);
+    let currentRecipes = [];
+    let manualListItems = [];
+    let currentUserPos = { lat: 45.528, lng: -73.935 };
+    let userAllergies = new Set();
+    let customRestrictionText = "";
+    let currentModalIngredients = [];
+    let pendingRecipeForAdd = null;
+    let pendingRecipeMask = new Set();
+    let searchRadius = 15;
+
+    // --- Init ---
+    function init() {
+        updateSortedRecipes();
+        renderStores();
+        renderWeeklyPlan();
+        requestLocation(); 
+        
+        document.getElementById('multi-store-toggle').addEventListener('change', (e) => {
+            multiStoreMode = e.target.checked;
+            if (!multiStoreMode && selectedStores.size > 1) {
+                const first = selectedStores.values().next().value;
+                selectedStores.clear();
+                selectedStores.add(first);
+            }
+            renderStores();
+            updateSortedRecipes();
+        });
+        
+        document.getElementById('allergy-btn').onclick = () => document.getElementById('allergy-modal').classList.remove('hidden');
+        document.getElementById('tab-recipes').onclick = switchTabRecipes;
+        document.getElementById('tab-specials').onclick = switchTabSpecials;
+        
+        if(!localStorage.getItem('proviConsent')) document.getElementById('consent-banner').classList.remove('hidden');
+        
+        // Initial tab check for mobile
+        if(window.innerWidth < 768) {
+            switchMobileTab('stores');
+        }
+    }
+
+    function requestLocation() {
+        const status = document.getElementById('location-status');
+        status.textContent = "Localisation...";
+        if (navigator.geolocation) {
+            navigator.geolocation.getCurrentPosition(
+                (pos) => {
+                    currentUserPos = { lat: pos.coords.latitude, lng: pos.coords.longitude };
+                    status.textContent = "Ma Position";
+                    renderStores();
+                    updateSortedRecipes(); 
+                },
+                (err) => { status.textContent = "Sainte-Marthe (Défaut)"; }
+            );
+        }
+    }
+
+    function updateRadius(val) {
+        searchRadius = parseInt(val);
+        document.getElementById('radius-label').textContent = val + " km";
+        renderStores();
+        updateSortedRecipes(); 
+    }
+
+    function getDist(lat1, lon1, lat2, lon2) {
+        const R = 6371; 
+        const dLat = (lat2-lat1)*(Math.PI/180); const dLon = (lon2-lon1)*(Math.PI/180);
+        const a = Math.sin(dLat/2)*Math.sin(dLat/2) + Math.cos(lat1*(Math.PI/180))*Math.cos(lat2*(Math.PI/180)) * Math.sin(dLon/2)*Math.sin(dLon/2);
+        return (R * 2 * Math.atan2(Math.sqrt(a), Math.sqrt(1-a))).toFixed(1);
+    }
+
+    function updateSortedRecipes() {
+        const scored = allRecipes.map(r => {
+            const specials = getRecipeSpecials(r);
+            return { ...r, specialCount: specials.length };
+        });
+        scored.sort((a, b) => b.specialCount - a.specialCount);
+        currentRecipes = scored; 
+        renderRecipes();
+    }
+
+    function getPriceForIngredient(searchKey) {
+        let bestPrice = priceDB[searchKey] || 5.00;
+        let storeName = 'Prix régulier';
+        let isSpecial = false;
+
+        selectedStores.forEach(storeId => {
+            const store = stores.find(s => s.id === storeId);
+            const dist = getDist(currentUserPos.lat, currentUserPos.lng, store.lat, store.lng);
+            if (dist <= searchRadius) {
+                if (store.specials[searchKey] && store.specials[searchKey] < bestPrice) {
+                    bestPrice = store.specials[searchKey];
+                    storeName = store.name;
+                    isSpecial = true;
+                }
+            }
+        });
+        return { price: bestPrice, store: storeName, isSpecial };
+    }
+
+    function getRecipeSpecials(recipe) {
+        const specials = [];
+        recipe.ingredients.forEach(ing => {
+            const p = getPriceForIngredient(ing.search);
+            if(p.isSpecial) specials.push({ name: ing.name, price: p.price, store: p.store });
+        });
+        return specials;
+    }
+
+    function updateAllergies() {
+        userAllergies.clear();
+        document.querySelectorAll('.allergy-checkbox:checked').forEach(cb => userAllergies.add(cb.value));
+        customRestrictionText = document.getElementById('custom-restriction').value.toLowerCase();
+        const count = userAllergies.size + (customRestrictionText ? 1 : 0);
+        const badge = document.getElementById('active-filters-badge');
+        badge.textContent = count;
+        badge.classList.toggle('hidden', count === 0);
+        document.getElementById('allergy-modal').classList.add('hidden');
+        renderRecipes();
+    }
+
+    function renderStores() {
+        let visibleStores = 0;
+        document.getElementById('store-list').innerHTML = stores.map(store => {
+            const dist = getDist(currentUserPos.lat, currentUserPos.lng, store.lat, store.lng);
+            if(dist > searchRadius) return ''; 
+            visibleStores++;
+            const isSel = selectedStores.has(store.id);
+            const icon = isSel ? (multiStoreMode ? 'check_box' : 'radio_button_checked') : (multiStoreMode ? 'check_box_outline_blank' : 'radio_button_unchecked');
+            return `
+            <div onclick="toggleStore('${store.id}')" class="bg-white border ${isSel ? 'border-emerald-500 bg-emerald-50/30' : 'border-slate-200'} p-3 rounded-xl cursor-pointer transition-all hover:shadow-md mb-2">
+                <div class="flex items-center gap-3">
+                    <span class="material-symbols-outlined text-emerald-600 text-2xl">${icon}</span>
+                    <div>
+                        <div class="font-bold text-sm text-slate-800">${store.name}</div>
+                        <div class="text-[10px] text-slate-500 flex items-center gap-1"><span class="material-symbols-outlined text-[10px]">distance</span> ${dist} km</div>
+                    </div>
+                </div>
+            </div>`;
+        }).join('');
+        
+        if(visibleStores === 0) document.getElementById('store-list').innerHTML = "<div class='text-center text-slate-400 p-4 text-xs'>Aucune épicerie dans ce rayon.<br>Augmentez la distance.</div>";
+    }
+
+    function renderRecipes() {
+        const container = document.getElementById('content-area');
+        container.innerHTML = currentRecipes.map((r, idx) => {
+            const recipeSpecials = getRecipeSpecials(r);
+            const isHighlight = idx < 3 && recipeSpecials.length >= 2;
+            const borderClass = isHighlight ? 'border-emerald-300 ring-1 ring-emerald-100 shadow-md' : 'border-slate-200 shadow-sm';
+            const specialsText = recipeSpecials.
